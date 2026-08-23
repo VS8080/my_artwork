@@ -17,6 +17,12 @@ export const metadata: Metadata = {
   description: "My personal gallery",
 };
 
+const screen = {
+  sm: "480px",
+  md: "720px",
+  lg: "1024px"
+}
+
 export default function RootLayout({ children }: LayoutProps<"/">) {
   return (
     <html
