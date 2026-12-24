@@ -1,12 +1,14 @@
+"use client"
+
 import Image from "next/image";
+import Link from "next/link";
+import { useState } from 'react';
+import {EventHandler} from "react";
 
 export default function Home() {
   return (
-      <div>
+      <main>
           <title> Digital Gallery </title>
-            <nav>
-              About + Contact
-            </nav>
           <h1 className={"border text-center py-70"}>
             My Preservation Gallery
           </h1>
@@ -23,6 +25,6 @@ export default function Home() {
                         Digital Art
                     </button>
                 </div>
-      </div>
+      </main>
   );
 }
