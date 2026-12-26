@@ -1,0 +1,59 @@
+/* For each artwork */
+
+.flexible-container{
+    display: inline-flex;
+    flex-direction: row;
+    border-style: solid;
+}
+
+.flexible-box{
+    display: flex;
+    flex-wrap: wrap;
+    position:static;
+    justify-content: center;
+    gap: 10px 10px;
+}
+
+.flexible-container .flexible-box{
+    display:flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+}
+
+.flexible-box > div > img{
+    display: inline-flex;
+    flex-direction: row;
+}
+
+img{
+    flex-wrap: wrap;
+    width:100%;
+}
+
+@keyframes grow {
+    from {
+        width: 250px;
+        height: 250px;
+    }
+    to {
+        width: 300px;
+        height: 300px;
+    }
+}
+
+@media screen and (max-width: 200px){
+    img{
+        flex-flow: column wrap;
+    }
+}
+
+@media screen and (min-width: 500px){
+    img{
+        image-orientation:flip;
+        width: 300px;
+        height: 300px;
+        flex-flow: row wrap;
+        animation-name: grow;
+        animation-duration: 1s;
+    }
+}

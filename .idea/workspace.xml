@@ -5,26 +5,10 @@
   </component>
   <component name="ChangeListManager">
     <list default="true" id="9c7cb185-1298-4c3f-a77b-0c5bd5b87bee" name="Changes" comment="">
-      <change afterPath="$PROJECT_DIR$/app/about/aboutLayout.tsx" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/app/about/page.tsx" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/app/api/digitalPieces/route.ts" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/app/digital/page.tsx" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/app/gallery.tsx" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/app/navBar.tsx" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/app/oilpastel/page.tsx" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/app/sketch/page.tsx" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/.gitignore" beforeDir="false" afterPath="$PROJECT_DIR$/.gitignore" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/.idea/.gitignore" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/.idea/dictionaries/project.xml" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/.idea/inspectionProfiles/Project_Default.xml" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/.idea/modules.xml" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/.idea/nextjs_test.iml" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/.idea/vcs.xml" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/app/layout.tsx" beforeDir="false" afterPath="$PROJECT_DIR$/app/layout.tsx" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/app/page.tsx" beforeDir="false" afterPath="$PROJECT_DIR$/app/page.tsx" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/next.config.ts" beforeDir="false" afterPath="$PROJECT_DIR$/next.config.ts" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/package-lock.json" beforeDir="false" afterPath="$PROJECT_DIR$/package-lock.json" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/package.json" beforeDir="false" afterPath="$PROJECT_DIR$/package.json" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/app/about/aboutLayout.tsx" beforeDir="false" afterPath="$PROJECT_DIR$/app/gallery.css" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/app/gallery.tsx" beforeDir="false" afterPath="$PROJECT_DIR$/app/home.tsx" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/app/navBar.tsx" beforeDir="false" afterPath="$PROJECT_DIR$/app/navBar.tsx" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -34,6 +18,18 @@
   <component name="Git.Settings">
     <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
   </component>
+  <component name="GitHubPullRequestSearchHistory">{
+  &quot;lastFilter&quot;: {
+    &quot;state&quot;: &quot;OPEN&quot;,
+    &quot;assignee&quot;: &quot;VS8080&quot;
+  }
+}</component>
+  <component name="GithubPullRequestsUISettings">{
+  &quot;selectedUrlAndAccountId&quot;: {
+    &quot;url&quot;: &quot;https://github.com/VS8080/my_artwork.git&quot;,
+    &quot;accountId&quot;: &quot;98601c42-2bc0-4db9-b16e-48c50b7bda27&quot;
+  }
+}</component>
   <component name="ProjectColorInfo">{
   &quot;associatedIndex&quot;: 4,
   &quot;fromUser&quot;: false
@@ -65,8 +61,8 @@
     "nodejs_interpreter_path": "C:/Users/ysara/AppData/Roaming/JetBrains/WebStorm2026.2/node/versions/20.15.0/node",
     "nodejs_package_manager_path": "npm",
     "npm.Next.js: server-side.executor": "Run",
-    "settings.editor.selected.configurable": "advanced.settings",
-    "ts.external.directory.path": "C:\\Users\\ysara\\WebstormProjects\\nextjs_test\\node_modules\\typescript\\lib"
+    "settings.editor.selected.configurable": "preferences.pluginManager",
+    "ts.external.directory.path": "C:\\Program Files\\JetBrains\\WebStorm 2026.2.1\\plugins\\javascript-plugin\\jsLanguageServicesImpl\\external"
   }
 }]]></component>
   <component name="RecentsManager">
@@ -75,12 +71,17 @@
       <recent name="C:\Users\ysara\WebstormProjects\nextjs_test\app\oilpastel" />
     </key>
     <key name="MoveFile.RECENT_KEYS">
+      <recent name="C:\Users\ysara\WebstormProjects\nextjs_test\backend" />
+      <recent name="C:\Users\ysara\WebstormProjects\nextjs_test" />
       <recent name="C:\Users\ysara\WebstormProjects\nextjs_test\app" />
       <recent name="C:\Users\ysara\WebstormProjects\nextjs_test\app\digital" />
       <recent name="C:\Users\ysara\WebstormProjects\nextjs_test\app\main" />
     </key>
   </component>
   <component name="RunManager" selected="npm.Next.js: server-side">
+    <configuration name="Next.js: debug client-side" type="JavascriptDebugType" uri="http://localhost:3000/">
+      <method v="2" />
+    </configuration>
     <configuration name="Next.js: debug client-side" type="JavascriptDebugType" uri="http://localhost:3000/">
       <method v="2" />
     </configuration>
@@ -119,7 +120,9 @@
       <workItem from="1794591762587" duration="4410000" />
       <workItem from="1794974862759" duration="1231000" />
       <workItem from="1795411985700" duration="1790000" />
-      <workItem from="1797979353996" duration="666000" />
+      <workItem from="1797979353996" duration="2795000" />
+      <workItem from="1798147223972" duration="117000" />
+      <workItem from="1798147643482" duration="12075000" />
     </task>
     <servers />
   </component>
